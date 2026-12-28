@@ -249,7 +249,6 @@ gimp
 #########
 geany
 meld
-dbeaver
 
 ######################
 #Network & Bluetooth##
@@ -263,7 +262,6 @@ pipewire-alsa
 pipewire-jack
 pipewire-pulse
 wireplumber
-reflector
 
 #########################
 ##Programming-languages##
@@ -297,13 +295,6 @@ geary
 #########
 cups
 system-config-printer
-
-#########
-#Docker##
-########
-docker
-docker-compose
-lazydocker
 
 ############
 #system-tools##

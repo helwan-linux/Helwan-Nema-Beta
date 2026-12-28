@@ -166,8 +166,7 @@ xterm
 ###################
 nema
 evince
-gedit
-gnome-calculator
+galculator
 eog
 gimp
 xclip
@@ -239,10 +238,6 @@ ttf-opensans
 #########
 #Games##
 #########
-#cuyo
-#artikulate
-#blurble
-#openra
 lutris
 vkd3d
 gamemode
@@ -260,7 +255,6 @@ gnumeric
 #editor##
 #########
 geany
-code
 meld
 python-pyqt5
 qtcreator
@@ -300,7 +294,6 @@ dos2unix
 mpv
 smplayer
 audacious
-imv
 guvcview
 
 #############
@@ -380,6 +373,8 @@ hel-iso-signer
 hel-insight
 hsr
 hel-pdf-tools
+omar
+basma
 
 ###############
 #helwan-Games##

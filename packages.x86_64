@@ -170,7 +170,6 @@ nema
 evince
 galculator
 eog
-gimp
 xclip
 
 ###########
@@ -243,6 +242,7 @@ steam
 #########
 abiword
 gnumeric
+gimp
 
 #########
 #editor##
